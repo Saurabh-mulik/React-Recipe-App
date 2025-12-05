@@ -26,7 +26,7 @@ const Navbar = ({ handleSearch }) => {
               className="flex items-center text-2xl font-black text-white hover:text-blue-400 transition duration-300 tracking-widest"
             >
               <Zap className="w-7 h-7 mr-2 text-yellow-400 fill-yellow-400/20" />
-              <span className="text-blue-400">Master</span>Chef
+              <span className="text-blue-400">Master</span>Cook
             </Link>
 
             <form
